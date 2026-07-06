@@ -1,8 +1,0 @@
-# Copy this file to android/key.properties for production release builds.
-# Never commit android/key.properties or the keystore file.
-# storeFile is relative to the android/ directory.
-storePassword=change-me
-keyPassword=change-me
-keyAlias=upload
-storeFile=app/upload-keystore.jks
-storeType=pkcs12
