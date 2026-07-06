@@ -1,45 +1,46 @@
 # IND Editor
 
-IND Editor ek modern mobile video editing app hai jo maine, Piyush, Flutter me build ki hai. Is project ka focus smooth editing workflow, clean interface, fast timeline controls, layered media editing, aur creator-friendly export pipeline par hai.
+IND Editor is a mobile video editing app built for short videos, reels, status edits, photo-video compositions, and social media exports.
 
-## Mere baare me
-Main is app ka creator aur developer hoon. Is repository me jo product flow, screens, editor logic, timeline system, transitions, text packs, audio workflow, PIP overlays, export pipeline aur overall structure hai, woh maine khud design aur develop kiya hai.
+**Made by Piyush**
 
-## App overview
-IND Editor short videos, reels, status edits, montage clips, text-based edits, photo-video compositions aur social media exports ke liye banaaya gaya hai.
+## Overview
+IND Editor follows a media-first workflow:
+- choose a video from the gallery
+- choose a photo from the gallery
+- or start with a blank black canvas
 
-App ka workflow media-first rakha gaya hai:
-- gallery se video choose karo
-- gallery se photo choose karo
-- ya blank black canvas ke saath new project start karo
+The app is focused on a fast editing flow, clear timeline control, layered media editing, and reliable export.
 
-## Main features
-- Email/Password aur Google Sign-In
-- Home screen with import-first workflow
-- Project create, open, rename, duplicate, delete
+## Main Features
+- Email/Password sign-in
+- Google Sign-In
+- Home screen with import-first project creation
+- Create, open, rename, duplicate, and delete projects
 - Timeline-based editing
-- Clip trim, split, duplicate, reorder, delete
-- Image aur video import
+- Video and image import
+- Trim, split, duplicate, reorder, and delete clips
 - Transition picker with categories
 - Transition duration control
-- Effects aur filters browser
-- Text layers with multiple premium text packs
+- Filters and effects browser
+- Text layers with multiple text packs
 - PIP overlays
 - Audio import
 - Voiceover recording
-- 720p / 1080p export
-- 30fps / 60fps / 120fps export options
+- 720p and 1080p export
+- 30fps, 60fps, and 120fps export options
 - Firebase sync with local persistence fallback
+- Autosave support
 
-## Editor features
+## Editor Tools
 ### Timeline
 - main clip lane
 - snap support
-- clip drag and reorder
-- cut point transition add button
+- drag and reorder
+- cut-point transition button
 - ruler and playhead tracking
 
-### Clip tools
+### Clip Tools
 - trim
 - split
 - speed
@@ -49,7 +50,7 @@ App ka workflow media-first rakha gaya hai:
 - move left / move right
 - delete
 
-### Transition system
+### Transition Library
 Available transition families include:
 - Fade
 - Dissolve
@@ -74,8 +75,8 @@ Available transition families include:
 - Shaky Inhale
 - Blur Swipe
 
-### Text system
-Text packs include multiple preset styles such as:
+### Text System
+Text packs include styles such as:
 - Clean
 - Pop
 - Neon
@@ -99,26 +100,26 @@ Text packs include multiple preset styles such as:
 - Soft
 - Minimal
 
-### Audio system
+### Audio System
 - background music import
 - voiceover recording
 - volume control
 - fade in / fade out
 - start position adjustment
 
-### PIP system
+### PIP System
 - image PIP
 - video PIP
-- drag / scale overlay
+- drag and scale overlay
 - preset positions
 - opacity and duration control
 
-## Tech stack
-This project is written in:
+## Tech Stack
+Languages and framework:
 - Dart
 - Flutter
 
-Core packages and services used:
+Core packages and services:
 - Flutter Riverpod
 - Firebase Core
 - Firebase Auth
@@ -133,17 +134,17 @@ Core packages and services used:
 - File Picker
 - Record
 
-## Project structure
+## Project Structure
 Important folders:
-- `lib/features/` → app screens and feature modules
-- `lib/services/` → auth, editor, firestore, storage, export logic
-- `lib/models/` → project and user models
-- `lib/providers/` → Riverpod state management
-- `android/` → Android build setup
-- `assets/` → app assets
-- `docs/` → setup and signing notes
+- `lib/features/` — app screens and feature modules
+- `lib/services/` — auth, editor, firestore, storage, and export logic
+- `lib/models/` — project and user models
+- `lib/providers/` — Riverpod state management
+- `android/` — Android build setup
+- `assets/` — app assets
+- `docs/` — setup and signing notes
 
-## Run locally
+## Run Locally
 ```bash
 flutter pub get
 flutter run
@@ -156,16 +157,16 @@ flutter test
 flutter build apk --release
 ```
 
-## Firebase notes
-Google Sign-In aur Firebase Android app setup ke liye correct package name aur SHA fingerprints required hote hain. Fresh signing setup ya repo migration ke baad `google-services.json` ko update karna zaroori ho sakta hai.
+## Firebase Notes
+Google Sign-In and Firebase Android setup require the correct package name and SHA fingerprints. After a fresh signing setup or repo migration, `google-services.json` may need to be updated.
 
-## Goal of this project
-Mera goal IND Editor ko ek strong creator app banaana hai jisme:
-- fast editing ho
-- export reliable ho
-- timeline clear ho
-- transitions visually strong ho
-- text, audio aur overlays practical tareeke se kaam karein
+## Goal
+The goal of IND Editor is to provide a strong creator workflow with:
+- fast editing
+- reliable export
+- a clear timeline
+- strong visual transitions
+- practical text, audio, and overlay tools
 
-## Author
-Built and maintained by **Piyush**.
+## Credits
+Made by Piyush.
